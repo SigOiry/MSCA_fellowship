@@ -1,0 +1,25 @@
+project:
+  type: default
+  output-dir: docs
+  render:
+    - index.qmd
+    - part-a-worksheet.qmd
+    - part-b1.qmd
+    - part-b2.qmd
+
+lang: en
+editor: visual
+
+execute:
+  echo: false
+  warning: false
+  message: false
+
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    theme: cosmo
+  pdf:
+    colorlinks: true

@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.quarto/
+
+/.quarto/
+**/*.quarto_ipynb
+Biblio/MSCA_ressources/REOPTIMIZE_Last_Version_9_Sept_2015.pdf
+Biblio/A_roman/*

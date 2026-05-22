@@ -1,0 +1,190 @@
+---
+title: "MSCA PF Part A Worksheet"
+subtitle: "Administrative and compliance preparation"
+bibliography: Biblio/references.bib
+format:
+  html:
+    toc: true
+    number-sections: true
+  pdf:
+    toc: true
+    number-sections: true
+    colorlinks: true
+    geometry:
+      - margin=2.5cm
+---
+
+::: callout-warning
+Use this worksheet to prepare the information required for the administrative part of the proposal.
+:::
+
+# Eligibility and Compliance Pre-Check
+
+## Researcher eligibility
+
+- Confirm that the researcher holds a doctoral degree or has successfully defended the PhD before the call deadline.
+- Confirm that the researcher stays within the `8-year` post-PhD research experience limit, after any admissible deductions.
+- For `European Fellowships`, confirm the mobility rule: no more than `12 months in the 36 months` before the call deadline in the country of the beneficiary.
+- For `Global Fellowships`, confirm the mobility rule: no more than `12 months in the 36 months` before the call deadline in the country of the outgoing-phase host.
+- For `Global Fellowships`, confirm that the researcher is a national or long-term resident of an EU Member State or Horizon Europe Associated Country.
+
+## Host and organisational eligibility
+
+- Confirm that the beneficiary is a single independent legal entity established in a Member State or Associated Country.
+- Confirm that the supervisor and the researcher are two different people.
+- Confirm that the beneficiary is willing to submit the proposal and bear responsibility for the action.
+- If relevant, confirm that the beneficiary will have any required Gender Equality Plan in place before grant signature.
+- If `Global Fellowship`, confirm that the outgoing-phase associated partner is in a non-associated Third Country and will provide an up-to-date letter of commitment in `Part B-2`.
+
+## Resubmission and exclusivity checks
+
+- Only one proposal may be submitted per individual researcher. If several are submitted, only the last one counts.
+- If the same host submits multiple proposals with the same research objectives and work plan for different researchers, only the first submitted proposal is eligible.
+- Check the resubmission restriction for proposals involving the same recruiting organisation and researcher from the `2025` call that scored below `80%`.
+
+# Project Control Panel
+
+| Field | Working value |
+|----|----|
+| Proposal acronym | `TBD` |
+| Working title | `TBD` |
+| Fellowship type | `European Fellowship` / `Global Fellowship` |
+| Scientific panel | `CHE / SOC / ECO / ENG / ENV / LIF / MAT / PHY` |
+| Beneficiary | `TBD` |
+| Supervisor | `TBD` |
+| Researcher | `TBD` |
+| Standard project duration | `12-24 months EF` / `24-36 months GF` |
+| Secondment planned | `Yes / No` |
+| Non-academic placement planned | `Yes / No` |
+| ERA Fellowship option | `Yes / No` |
+| Euratom relevance | `Yes / No` |
+
+# 1. General Information
+
+## Proposal title
+
+`[Insert a title of no more than 200 characters, understandable to a non-specialist.]`
+
+## Scientific panel and descriptors
+
+| Item             | Draft      |
+|------------------|------------|
+| Scientific panel | `TBD`      |
+| Descriptor 1     | `TBD`      |
+| Descriptor 2     | `TBD`      |
+| Descriptor 3     | `TBD`      |
+| Descriptor 4     | `Optional` |
+| Descriptor 5     | `Optional` |
+
+- Choose at least `3` and up to `5` descriptors.
+- The first two descriptors should come from the same panel as the selected scientific panel.
+
+## Free keywords
+
+`[Insert free keywords, max 200 characters including spaces.]`
+
+## Abstract
+
+`[Insert abstract, max 2000 characters including spaces.]`
+
+Prompt:
+
+- State the problem, objective, approach, training value, and expected impact in a form accessible to evaluators outside the narrow specialty.
+- Do not include sensitive information, because the abstract may become public if the project is funded.
+
+# 2. Participants
+
+| Role | Organisation | Country | Supervisor | Notes |
+|---------------|---------------|---------------|---------------|---------------|
+| Beneficiary | `TBD` | `TBD` | `TBD` | `Mandatory` |
+| Associated partner for outgoing phase | `TBD` | `TBD` | `TBD` | `GF only` |
+| Associated partner for non-academic placement | `TBD` | `TBD` | `TBD` | `If applicable` |
+
+Prompt:
+
+- In Part A, include only the associated partners required there.
+- Secondment hosts are not encoded as participating organisations in Part A.
+- Short visits are not secondments and must not be encoded as associated partners in Part A.
+
+# 3. Budget and Project Structure
+
+## Fellowship configuration
+
+| Item                            | Draft                                     |
+|---------------------------------|-------------------------------------------|
+| Fellowship type                 | `European Fellowship / Global Fellowship` |
+| Standard duration               | `TBD`                                     |
+| Outgoing phase duration         | `TBD if GF`                               |
+| Return phase duration           | `12 months if GF`                         |
+| Non-academic placement duration | `0-6 months if applicable`                |
+
+## Additional structural elements
+
+| Element                | Planned?   | Duration | Host  | Rationale |
+|------------------------|------------|----------|-------|-----------|
+| Secondment 1           | `Yes / No` | `TBD`    | `TBD` | `TBD`     |
+| Secondment 2           | `Yes / No` | `TBD`    | `TBD` | `TBD`     |
+| Non-academic placement | `Yes / No` | `TBD`    | `TBD` | `TBD`     |
+
+## Secondments and non-academic placements rules
+
+| Feature | Secondment | Non-academic placement |
+|------------------------|------------------------|------------------------|
+| Mandatory | No | No |
+| Sector | Any sector | Non-academic sector only |
+| Timing in EF | During the standard duration only | After the standard duration only |
+| Timing in GF | During the outgoing phase only | After the return phase, as an additional period |
+| Maximum duration | Up to half of the standard duration or outgoing phase | Up to 6 months |
+| Can be split | Yes | No |
+| Encoded in Part A participants | No | Yes |
+| Described in Part B-1 | Yes | Yes |
+| Listed in Part B-2 tables 5.1 and 5.2 | Yes | Yes |
+| Letter of commitment | No | No |
+
+::: callout-important
+Do not encode a secondment host as a non-academic placement host, and do not place a non-academic placement inside the standard fellowship duration.
+:::
+
+# 4. Ethics and Security
+
+## Ethics issues table working notes
+
+Review the official ethics categories and record whether the project touches any of the following:
+
+- Human embryonic stem cells and human embryos
+- Humans
+- Human cells and tissues
+- Personal data
+- Animals
+- Non-EU countries
+- Environment, health and safety
+- Artificial intelligence
+- Other ethics issues
+
+## Ethics self-assessment draft
+
+`[Explain the ethical dimension of the objectives, methodology, and likely impact. Then explain compliance with ethical principles and relevant legislation in every country where the work will be carried out.]`
+
+## Security issues table working notes
+
+Review the official security categories and record whether the project touches any of the following:
+
+- EU classified information
+- Misuse potential
+- National security restrictions
+- Other security issues
+
+## Security self-assessment draft
+
+`[Explain any security-related risks, restrictions, approvals, data-handling measures, or dual-use concerns.]`
+
+# 5. Other Questions and Declarations
+
+Use this section as a drafting checklist before final submission:
+
+- Compulsory national service in the last 3 years?
+- Refugee-status procedure or EU temporary protection relevance?
+- Nationality and long-term residence status, where relevant for eligibility?
+- ERA Fellowship participation choice?
+- Euratom relevance?
+- Declarations on eligibility, exclusion grounds, operational capacity, and correctness of the submission?

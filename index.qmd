@@ -1,0 +1,52 @@
+---
+title: "MSCA PF Proposal Structure"
+bibliography: Biblio/references.bib
+format:
+  html:
+    title-block-banner: false
+---
+
+# Submission Package
+
+The proposal is built around the three official components below:
+
+| Component | Purpose | Status |
+|------------------------|----------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| [Part A](part-a-worksheet.qmd) | Administrative and compliance information | Completed in the online submission form |
+| [Part B-1](part-b1.qmd) | Scientific, training, impact, and implementation narrative | Main narrative document |
+| [Part B-2](part-b2.qmd) | Annex sections, CV, capacity tables, ethics or security overflow, and Green Charter text | Supporting annex document |
+
+# Role of Each Component
+
+## [Part A](part-a-worksheet.qmd)
+
+- Proposal title
+- Panel and descriptors
+- Keywords and abstract
+- Participants
+- Budget structure
+- Ethics and security declarations
+- Other administrative questions and declarations
+
+## [Part B-1](part-b1.qmd)
+
+- Excellence
+- Impact
+- Quality and efficiency of the implementation
+
+## [Part B-2](part-b2.qmd)
+
+- CV of the researcher
+- Capacity of the participating organisation(s)
+- Additional ethics information, if needed
+- Additional security information, if needed
+- Environmental considerations in light of the MSCA Green Charter
+- Letter of commitment for the outgoing-phase host in Global Fellowships, if applicable
+
+# Official Requirements
+
+- `Part A` is completed in the official online form.
+- `Part B-1` must remain within `10 A4 pages`.
+- `Part B-2` has no overall page limit, but should include only the required sections.
+- For `Global Fellowships`, the outgoing-phase letter of commitment is mandatory.
+- All parts must remain fully consistent with one another.

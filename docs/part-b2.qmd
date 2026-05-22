@@ -1,0 +1,144 @@
+---
+bibliography: Biblio/references.bib
+format:
+  html:
+    toc: true
+    number-sections: false
+  pdf:
+    toc: false
+    number-sections: false
+    papersize: a4
+    fontsize: 11pt
+    linestretch: 1
+    mainfont: "Times New Roman"
+    colorlinks: true
+    geometry:
+      - top=15mm
+      - bottom=15mm
+      - left=15mm
+      - right=15mm
+---
+
+::: {.callout-note}
+Use this document to prepare the annex sections required under `Part B-2`.
+Keep only the required sections in the final submission.
+:::
+
+# 4. CV of the researcher
+
+Indicative length: `5 pages`.
+
+Mandatory backbone:
+
+- Name of the researcher
+- Professional experience, most recent first, with exact consecutive dates in `dd/mm/yyyy`
+- Education, most recent first, with exact dates and the PhD award or defence date
+
+Add evidence under the following headings as relevant:
+
+- Publications, conference proceedings, monographs, data, software, algorithms, and other research outputs
+- Invited presentations
+- Conferences organised
+- Research expeditions led
+- Patents
+- Participation in industrial innovation
+- Prizes and awards
+- Funding received
+- Supervision and mentoring
+- Other relevant achievements
+
+Working draft:
+
+`[Insert CV draft here.]`
+
+# 5. Capacity of the participating organisation(s)
+
+## 5.1 Overview of participating organisations
+
+| Organisation role | PIC | Legal entity short name | Academic organisation (Y/N) | Country | Name of supervisor |
+|------------|------------|------------|------------|------------|------------|
+| Beneficiary | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` |
+| Associated partner linked to a beneficiary | `If applicable` | `TBD` | `TBD` | `TBD` | `TBD` |
+| Associated partner for outgoing phase | `GF only` | `TBD` | `TBD` | `TBD` | `TBD` |
+| Associated partner for secondment | `If applicable` | `TBD` | `TBD` | `TBD` | `TBD` |
+| Associated partner for non-academic placement | `If applicable` | `TBD` | `TBD` | `TBD` | `TBD` |
+
+## 5.2 Capacity template for each organisation
+
+For the `beneficiary`, this section should be `maximum 1 page`. For each `associated partner`, this section should be `maximum 1/2 page`.
+
+### Organisation record template
+
+| Field | Draft |
+|------------------------------------|------------------------------------|
+| Organisation category | `Beneficiary / Associated partner` |
+| Full legal name | `TBD` |
+| Short name | `TBD` |
+| Country | `TBD` |
+| General description | `TBD` |
+| Role and profile of supervisor | `TBD` |
+| Key research facilities, infrastructure and equipment | `TBD` |
+| Previous and current involvement in EU-funded or comparable actions | `TBD` |
+| Nature of any link with the beneficiary, if applicable | `TBD` |
+
+Prompt:
+
+- Declare any inter-relationship between participating organisations or individuals and other entities or persons where relevant.
+- Ensure consistency between the legal entity in Part A and the department or unit described here.
+
+# 6. Additional ethics information
+
+Use this section only for ethics information that could not fit into Part A.
+
+Working draft:
+
+`[Insert any additional ethics information here.]`
+
+# 7. Additional information on security screening
+
+Use this section only for security information that could not fit into Part A.
+
+Working draft:
+
+`[Insert any additional security information here.]`
+
+# 8. Environmental considerations in light of the MSCA Green Charter
+
+Indicative limit from the official template: `max 1/2 page`.
+
+Draft prompt:
+
+- Explain how the project will be implemented sustainably.
+- Address travel, digital practices, procurement, lab or field protocols, data storage, energy use, waste, and any discipline-specific environmental impact.
+- Focus on realistic measures that match the project scale.
+
+Working draft:
+
+`[Insert draft text for Section 8.]`
+
+# 9. Required for Global Fellowships only: letter of commitment from the associated partner hosting the outgoing phase
+
+Checklist from the official template:
+
+- On headed paper or bearing institutional stamp
+- Up to date and not dated before the call publication
+- Refers clearly to the identified proposal
+- Explains the precise role of the associated partner
+- Signed by a person entitled to commit the organisation
+
+Working draft:
+
+`[Insert or attach the final signed letter only if this is a Global Fellowship.]`
+
+# AI use disclosure for proposal preparation
+
+If generative AI tools were used in proposal preparation, add a transparent statement at the end of Part B-2 describing:
+
+- Which tool was used
+- For what purpose
+- Which sections were affected
+- How the content was checked and validated by the applicants
+
+Working draft:
+
+`[Insert AI use disclosure here if applicable. Otherwise delete this section before final submission.]`
